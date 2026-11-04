@@ -3,7 +3,7 @@
 ![Status](https://img.shields.io/badge/status-Sprint%2010%20Hardening-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Angular](https://img.shields.io/badge/Angular-22-dd0031)
-![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18-339933)
+![Node.js](https://img.shields.io/badge/Node.js-24.x-339933)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248)
 
 > A modern developer resource management platform for organizing bookmarks, notes, code snippets, and development resources.
