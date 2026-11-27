@@ -1,0 +1,15 @@
+D:\project\git rep\DevVault\DevVault_DotNet_Api\day1\bin\Debug\net10.0\day1.exe
+D:\project\git rep\DevVault\DevVault_DotNet_Api\day1\bin\Debug\net10.0\day1.deps.json
+D:\project\git rep\DevVault\DevVault_DotNet_Api\day1\bin\Debug\net10.0\day1.runtimeconfig.json
+D:\project\git rep\DevVault\DevVault_DotNet_Api\day1\bin\Debug\net10.0\day1.dll
+D:\project\git rep\DevVault\DevVault_DotNet_Api\day1\bin\Debug\net10.0\day1.pdb
+D:\project\git rep\DevVault\DevVault_DotNet_Api\day1\obj\Debug\net10.0\day1.GeneratedMSBuildEditorConfig.editorconfig
+D:\project\git rep\DevVault\DevVault_DotNet_Api\day1\obj\Debug\net10.0\day1.AssemblyInfoInputs.cache
+D:\project\git rep\DevVault\DevVault_DotNet_Api\day1\obj\Debug\net10.0\day1.AssemblyInfo.cs
+D:\project\git rep\DevVault\DevVault_DotNet_Api\day1\obj\Debug\net10.0\day1.csproj.CoreCompileInputs.cache
+D:\project\git rep\DevVault\DevVault_DotNet_Api\day1\obj\Debug\net10.0\day1.sourcelink.json
+D:\project\git rep\DevVault\DevVault_DotNet_Api\day1\obj\Debug\net10.0\day1.dll
+D:\project\git rep\DevVault\DevVault_DotNet_Api\day1\obj\Debug\net10.0\refint\day1.dll
+D:\project\git rep\DevVault\DevVault_DotNet_Api\day1\obj\Debug\net10.0\day1.pdb
+D:\project\git rep\DevVault\DevVault_DotNet_Api\day1\obj\Debug\net10.0\day1.genruntimeconfig.cache
+D:\project\git rep\DevVault\DevVault_DotNet_Api\day1\obj\Debug\net10.0\ref\day1.dll
